@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #e0f7fa, #fef9f5); /* soft background like water */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  width: 100%;
+  background: #004481; /* Awash Blue */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -50%;
+  width: 200%;
+  height: 50px;
+  background: rgba(255, 128, 0, 0.2); /* subtle orange wave */
+  border-radius: 50%;
+  animation: wave 6s linear infinite;
+}
+
+@keyframes wave {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(50%); }
+}
+
+.logo {
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 0;
+}
+
+#chatbox {
+  width: 420px;
+  max-width: 90%;
+  height: 500px;
+  background: #ffffffdd; /* slightly transparent white */
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+#messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  border-bottom: 1px solid #ccc;
+}
+
+.user, .bot {
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 12px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.user {
+  background: #004481; /* Blue */
+  color: white;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.bot {
+  background: #FF8000; /* Orange */
+  color: white;
+  align-self: flex-start;
+  text-align: left;
+}
+
+#input-area {
+  display: flex;
+  padding: 10px;
+  gap: 5px;
+  background: #f7f7f7;
+  border-top: 2px solid #FF8000; /* orange accent */
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: 2px solid #FF8000; /* focus accent in orange */
+}
+
+input:focus {
+  border-color: #FF8000;
+}
+
+button {
+  padding: 10px 15px;
+  background: #004481; /* Blue */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #002f5e;
+}
